@@ -1,0 +1,150 @@
+schemaVersion: loj-rebuild/v1alpha1
+record:
+  id: 20170616-law-63
+legacy:
+  repository: https://github.com/law-of-japan/20170616-law-63
+  frozenAt: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+sourceChecks:
+- source: src-kanpo-20170616
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 35・36頁
+  note: 内閣府の官報サイトの頁PDF（35・36頁）を閲覧。本法の全文がある。文字のコピーが許可されたPDFで、本文はAdobe-Japan1のCID。AdobeのCMap（UniJIS-UTF16-H）でCIDを文字に直して照合した。縦組み用の字形（CID 7923「っ」、7891「ー」）は対応する字と読んだ。項番号はCID 781〜788（全角の数字）。フォントは埋め込まれていない。
+- source: src-kanpo-20171213
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-20171213
+    locator: 1頁
+  note: 平成二十九年政令第三百二号（特例法の施行期日を平成三十一年四月三十日とする）を閲覧。施行期日の確認にだけ使用。
+mappings:
+- commit: 86d502af6c64265ea96269ffeb6e160aef8139fa
+  revisions: []
+  verification:
+    state: confirmed
+    reason: リポジトリ作成時のcommitで、README.mdだけを含み本文を含まない
+- commit: 23aa636bbff5d5e5abf9555325cabae31e5d4c30
+  revisions:
+  - x4et1w5x
+  - vwna0v95
+  - ew4rzqkk
+  verification:
+    state: unverified
+    reason: 旧ブランチ20170616_63で制定時の本文（本則・附則）を記入したcommit。制定時の本文は3版で同じなので、すべてに対応する。原典と旧本文の全文・全字体の完全照合は未了
+- commit: 5528868e439f91c86eb7554bc48f5b6edbb50eb9
+  revisions:
+  - x4et1w5x
+  - vwna0v95
+  - ew4rzqkk
+  verification:
+    state: unverified
+    reason: 旧ブランチ20170616_63で法令へのリンクを加えたcommit。対応する版は変わらない
+- commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+  revisions:
+  - x4et1w5x
+  - vwna0v95
+  - ew4rzqkk
+  verification:
+    state: unverified
+    reason: 旧masterの先端（凍結点）。制定時の本文を記入したcommit。制定時の本文は各版で同じなので、すべてに対応する。原典と旧本文の全文・全字体の完全照合は未了
+pending: []
+differences:
+- revision: x4et1w5x
+  class: structure
+  node: 20170616-law-63/main
+  note: 旧本文は本則の前に題名「天皇の退位等に関する皇室典範特例法」の見出しを置いている。題名は版パッケージのlaw.yamlに書き、本文に見出しとして置かない
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: article.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 35頁 題名
+  verification:
+    state: confirmed
+- revision: x4et1w5x
+  class: structure
+  node: 20170616-law-63/supplement/original
+  note: 旧本文は附則の前に題名の見出しを置き、附則の見出しを「附　則（平成二九年六月一六日法律第六十三号）」として法令番号を加えている。原典の見出しは「附　則」だけ
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則
+  verification:
+    state: confirmed
+- revision: x4et1w5x
+  class: wording
+  node: 20170616-law-63/supplement/original/article/3/paragraph/1/amendment/1/content/paragraph/1
+  recorded: 平成二十九年法律第六十三号
+  legacyText: 平成二十九年法律第▼▼▼号
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則第三条
+  verification:
+    state: confirmed
+- revision: x4et1w5x
+  class: wording
+  node: 20170616-law-63/supplement/original/article/6/paragraph/1
+  recorded: 平成二十九年法律第六十三号
+  legacyText: 平成二十九年法律第▼▼▼号
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則第六条第一項
+  verification:
+    state: confirmed
+- revision: x4et1w5x
+  class: wording
+  node: 20170616-law-63/supplement/original/article/11/paragraph/1/amendment/1/content/article/3/paragraph/1
+  recorded: 平成二十九年法律第六十三号
+  legacyText: 平成二十九年法律第▼▼▼号
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則第十一条
+  verification:
+    state: confirmed
+- revision: x4et1w5x
+  class: structure
+  node: 20170616-law-63/supplement/original/article/10/paragraph/1
+  note: 旧本文は被改正法の名称に祝日法のリポジトリへのリンクを、附則第三条・第六条の本法の題名にも本法のリポジトリ・附則へのリンクを付けている。原典にないリンクは版に入れない
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則第十条
+  verification:
+    state: confirmed
+- revision: x4et1w5x
+  class: structure
+  node: 20170616-law-63/main/article/3
+  note: 旧本文は項を番号付きの箇条書き（第一項にも「1.」）で、号を箇条書きで書いている。本則第三条・第四条、附則第一条・第四条〜第八条・第十一条の改正内容も同じ
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: article.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 35頁 本則第三条
+  verification:
+    state: confirmed
+- revision: x4et1w5x
+  class: structure
+  node: 20170616-law-63/supplement/original/article/11/paragraph/1/amendment/1
+  note: 旧本文は加える二条を、改正内容として区別せず引用ブロック（>）で書いている。附則第三条で加える項も同じ
+  legacy:
+    commit: f38956e9bf8c9dba6805ad2079959c0b616b3c42
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則第十一条
+  verification:
+    state: confirmed
