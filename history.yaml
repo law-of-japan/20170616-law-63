@@ -1,0 +1,159 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 20170616-law-63
+  label: 平成二十九年法律第六十三号
+sources:
+- id: src-kanpo-20170616
+  kind: promulgation
+  title: 官報 号外第128号 平成29年6月16日 35・36頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20170616/20170616g00128/pdf/20170616g001280036.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20170616-g128-35.pdf SHA-256 220e290cab8a3fc5633bffe22d481282d8a77c5af696369003db97146c68632c; docs/sources/kanpo-20170616-g128-36.pdf SHA-256 27dbba2c9b6d66198bbbd415aa8962c152ff5f83fa59575ca065c78fbc3ece2c
+- id: src-kanpo-20171213
+  kind: promulgation
+  title: 官報 第7163号 平成29年12月13日 1頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20171213/20171213h07163/pdf/20171213h071630001.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20171213-h7163-1.pdf SHA-256 30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe
+relations: []
+revisions:
+- id: x4et1w5x
+  label: 制定（公布の日に施行する規定の施行）
+  origin: enactment
+  effective:
+    state: derived
+    rule: 公布の日から
+    base:
+      state: date
+      value: '2017-06-16'
+      raw: 平成二十九年六月十六日
+      precision: day
+      evidence:
+      - source: src-kanpo-20170616
+        locator: 35頁 公布文の日付
+      verification:
+        state: confirmed
+    calc:
+      op: sameDay
+    value: '2017-06-16'
+    raw: ただし、第一条並びに次項、次条、附則第八条及び附則第九条の規定は公布の日から
+    evidence:
+    - source: src-kanpo-20170616
+      locator: 36頁 附則第一条ただし書
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-20170616
+      locator: 35頁 法律第六十三号（題名から本則第五条まで）、36頁 附則第一条〜第十一条
+    glyphCheck: unverified
+    glyphNotes: versions/x4et1w5x/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報情報検索サービスで本法の正誤を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
+  status: active
+- id: vwna0v95
+  label: 制定（附則第一条本文の政令で定める日に施行する規定の施行）
+  basedOn: x4et1w5x
+  basis:
+  - enactment:
+      scope:
+        text: 附則第一条ただし書に掲げる規定以外の規定（本則第二条から第五条まで、附則第三条から第七条まで）
+      evidence:
+      - source: src-kanpo-20170616
+        locator: 36頁 附則第一条
+  effective:
+    state: date
+    value: '2019-04-30'
+    raw: 平成三十一年四月三十日
+    precision: day
+    delegation:
+      raw: この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。
+      evidence:
+      - source: src-kanpo-20170616
+        locator: 36頁 附則第一条本文
+    determinedBy:
+      record:
+        id: m8gga517xr
+        label: 平成二十九年政令第三百二号
+      evidence:
+      - source: src-kanpo-20171213
+        locator: 1頁 政令第三百二号「天皇の退位等に関する皇室典範特例法の施行期日は、平成三十一年四月三十日とする。」
+    evidence:
+    - source: src-kanpo-20171213
+      locator: 1頁 政令第三百二号
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-20170616
+      locator: 35頁 法律第六十三号（題名から本則第五条まで）、36頁 附則第一条〜第十一条
+    glyphCheck: unverified
+    glyphNotes: versions/vwna0v95/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報情報検索サービスで本法の正誤を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
+  status: active
+- id: ew4rzqkk
+  label: 制定（附則第十条及び第十一条の施行）
+  basedOn: vwna0v95
+  basis:
+  - enactment:
+      scope:
+        text: 附則第十条及び第十一条
+      evidence:
+      - source: src-kanpo-20170616
+        locator: 36頁 附則第一条ただし書
+  effective:
+    state: derived
+    rule: この法律の施行の日の翌日から
+    base:
+      state: date
+      value: '2019-04-30'
+      raw: 平成三十一年四月三十日
+      precision: day
+      delegation:
+        raw: この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。
+        evidence:
+        - source: src-kanpo-20170616
+          locator: 36頁 附則第一条本文
+      determinedBy:
+        record:
+          id: m8gga517xr
+          label: 平成二十九年政令第三百二号
+        evidence:
+        - source: src-kanpo-20171213
+          locator: 1頁 政令第三百二号「天皇の退位等に関する皇室典範特例法の施行期日は、平成三十一年四月三十日とする。」
+      evidence:
+      - source: src-kanpo-20171213
+        locator: 1頁 政令第三百二号
+      verification:
+        state: confirmed
+    value: '2019-05-01'
+    raw: 附則第十条及び第十一条の規定はこの法律の施行の日の翌日から施行する。
+    evidence:
+    - source: src-kanpo-20170616
+      locator: 36頁 附則第一条ただし書
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-20170616
+      locator: 35頁 法律第六十三号（題名から本則第五条まで）、36頁 附則第一条〜第十一条
+    glyphCheck: unverified
+    glyphNotes: versions/ew4rzqkk/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報情報検索サービスで本法の正誤を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
+  status: active
+coverage:
+  state: unconfirmed

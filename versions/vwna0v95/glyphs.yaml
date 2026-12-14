@@ -1,0 +1,18 @@
+schemaVersion: loj-glyphs/v1alpha1
+revision: vwna0v95
+notes:
+- id: g1
+  node: 20170616-law-63/supplement/original/article/10/paragraph/1
+  offset: 3
+  recorded: 祝
+  kind: ambiguous
+  candidates:
+  - 祝
+  - 祝
+  basis: unifiedDefault
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 36頁 附則第十条
+  verification:
+    state: unverified
+    reason: 官報サイトのPDFではAdobe-Japan1のCID 2389（UniJIS-UTF16-HでU+795D）で組まれている。フォントは埋め込まれていない。祝日法の版の注記と同じく統合漢字を置いた。本文中のほかの「祝」も同じ。
