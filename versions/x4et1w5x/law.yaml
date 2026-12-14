@@ -1,0 +1,16 @@
+schemaVersion: loj/v1alpha2
+law:
+  id: 20170616-law-63
+  title: 天皇の退位等に関する皇室典範特例法
+  type: act
+  number: 法律第六十三号
+  promulgatedAt: '2017-06-16'
+  language: ja
+supplements:
+- key: original
+  title: 附　則
+documents:
+- path: main.md
+  parent: main
+- path: supplement.md
+  parent: supplement/original
