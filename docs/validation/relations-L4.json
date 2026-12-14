@@ -1,0 +1,101 @@
+{
+  "diagnostics": [],
+  "references": [
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/19660625-act-86"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/19480720-law-178"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/19730412-act-10"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/19851227-law-103"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/19890217-law-5"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/19950308-law-22"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/19981021-law-141"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/20010622-law-59"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/20050520-law-43"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/20140530-law-43"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/20170616-law-63"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/20180620-law-57"
+    },
+    {
+      "from": "loj:law-of-japan/19480720-law-178",
+      "result": "resolved",
+      "target": "loj:law-of-japan/m8gga517xr"
+    },
+    {
+      "from": "loj:law-of-japan/20170616-law-63",
+      "result": "resolved",
+      "target": "loj:law-of-japan/m8gga517xr"
+    }
+  ],
+  "results": [
+    {
+      "category": "relationResolution",
+      "check": "L4",
+      "result": "pass"
+    },
+    {
+      "category": "relationConsistency",
+      "check": "L4",
+      "result": "pass"
+    },
+    {
+      "category": "timeConsistency",
+      "check": "L4",
+      "result": "pass"
+    },
+    {
+      "category": "displayConsistency",
+      "check": "L4",
+      "result": "pass"
+    }
+  ],
+  "target": {
+    "commit": "",
+    "repository": "<registry>"
+  }
+}

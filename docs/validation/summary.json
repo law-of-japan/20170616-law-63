@@ -1,0 +1,220 @@
+{
+  "revisions": [
+    "x4et1w5x",
+    "vwna0v95",
+    "ew4rzqkk"
+  ],
+  "checks": [
+    {
+      "name": "x4et1w5x-L0",
+      "exitCode": 0,
+      "args": [
+        "x4et1w5x",
+        "--level",
+        "L0"
+      ],
+      "results": [
+        {
+          "check": "L0",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "x4et1w5x-L1",
+      "exitCode": 0,
+      "args": [
+        "x4et1w5x",
+        "--level",
+        "L1"
+      ],
+      "results": [
+        {
+          "check": "L1",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "vwna0v95-L0",
+      "exitCode": 0,
+      "args": [
+        "vwna0v95",
+        "--level",
+        "L0"
+      ],
+      "results": [
+        {
+          "check": "L0",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "vwna0v95-L1",
+      "exitCode": 0,
+      "args": [
+        "vwna0v95",
+        "--level",
+        "L1"
+      ],
+      "results": [
+        {
+          "check": "L1",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "ew4rzqkk-L0",
+      "exitCode": 0,
+      "args": [
+        "ew4rzqkk",
+        "--level",
+        "L0"
+      ],
+      "results": [
+        {
+          "check": "L0",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "ew4rzqkk-L1",
+      "exitCode": 0,
+      "args": [
+        "ew4rzqkk",
+        "--level",
+        "L1"
+      ],
+      "results": [
+        {
+          "check": "L1",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "history-L3",
+      "exitCode": 0,
+      "args": [
+        "20170616-law-63",
+        "--level",
+        "L3"
+      ],
+      "results": [
+        {
+          "category": "historyStructure",
+          "check": "L3",
+          "result": "pass"
+        },
+        {
+          "category": "evidence",
+          "check": "L3",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "rebuild",
+      "exitCode": 0,
+      "args": [
+        "20170616-law-63",
+        "--check",
+        "rebuild"
+      ],
+      "results": [
+        {
+          "check": "rebuild",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "registry",
+      "exitCode": 0,
+      "args": [
+        "loj-registry",
+        "--check",
+        "registry",
+        "--registration-space",
+        "law-of-japan"
+      ],
+      "results": [
+        {
+          "check": "registry",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "relations-L4",
+      "exitCode": 0,
+      "args": [
+        "--registry",
+        "loj-registry",
+        "--repository",
+        "20170616-law-63",
+        "--repository",
+        "19480720-law-178",
+        "--level",
+        "L4",
+        "--registration-space",
+        "law-of-japan"
+      ],
+      "results": [
+        {
+          "category": "relationResolution",
+          "check": "L4",
+          "result": "pass"
+        },
+        {
+          "category": "relationConsistency",
+          "check": "L4",
+          "result": "pass"
+        },
+        {
+          "category": "timeConsistency",
+          "check": "L4",
+          "result": "pass"
+        },
+        {
+          "category": "displayConsistency",
+          "check": "L4",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "change",
+      "exitCode": 0,
+      "args": [
+        "repo.bundle",
+        "--base",
+        "86d502af6c64265ea96269ffeb6e160aef8139fa",
+        "--head",
+        "1c72899526042663d1a02b518c51fbb61c94b0c8",
+        "--legacy-boundary",
+        "86d502af6c64265ea96269ffeb6e160aef8139fa"
+      ],
+      "results": [
+        {
+          "check": "change",
+          "result": "pass"
+        }
+      ]
+    }
+  ],
+  "sourceHashesMatch": true,
+  "versionTextsIdentical": true,
+  "legacyWordingMatches": true,
+  "legacyRefsUnchanged": true,
+  "heads": {
+    "law": "1c72899526042663d1a02b518c51fbb61c94b0c8",
+    "loj-registry": "09e1e5a4e3ca7105ceb26ead6d640695ebcfcda8",
+    "19480720-law-178": "0f130f613c83e8a16b8c3663bf1baf248d14acae",
+    "loj-validator": "7eed3a8af04bd32749a8125eb3fb4a1d7734f924"
+  },
+  "binarySha256": "e846581cf9c98c3a49674ba768e5ec30e6604666fd77fd08678b69449bdec8f8"
+}
